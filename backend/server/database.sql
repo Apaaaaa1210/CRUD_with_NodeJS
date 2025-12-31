@@ -1,0 +1,9 @@
+CREATE DATABASE IF NOT EXISTS siswa_db;
+USE siswa_db;
+
+CREATE TABLE IF NOT EXISTS siswa (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100),
+    kelas VARCHAR(50),
+    email VARCHAR(100)
+);
